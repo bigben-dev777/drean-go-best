@@ -1,0 +1,24 @@
+Name DreamGo
+Script ./run_dreamgo.py
+
+# The parameters to tune:
+#
+# * Name
+# * Lower bound
+# * Upper bound
+#
+LinearParameter UCT_EXP 0.4 1.6
+IntegerParameter VLOSS_CNT 1 5
+#LinearParameter FPU_REDUCE 0.01 0.80
+LinearParameter SOFTMAX_TEMPERATURE 0.5 1.0
+
+# Parallelization parameters
+Processor localhost
+Replications 2
+
+# Parameters for statistical model of outcome
+DrawElo 0
+
+# Regression parameters
+H 3
+Correlations all

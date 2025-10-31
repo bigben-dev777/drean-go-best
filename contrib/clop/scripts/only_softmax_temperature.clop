@@ -1,0 +1,21 @@
+Name DreamGo
+Script ./run_dreamgo.py
+
+# The parameters to tune:
+#
+# * Name
+# * Lower bound
+# * Upper bound
+#
+LinearParameter SOFTMAX_TEMPERATURE 0.0 1.0
+
+# Parallelization parameters
+Processor localhost
+Replications 2
+
+# Parameters for statistical model of outcome
+DrawElo 0
+
+# Regression parameters
+H 3
+Correlations all
